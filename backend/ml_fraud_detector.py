@@ -13,6 +13,8 @@ import json
 import sys
 import re
 import warnings
+import utils.transport
+import utils.session
 warnings.filterwarnings('ignore')
 
 class HighAccuracyFraudDetector:
